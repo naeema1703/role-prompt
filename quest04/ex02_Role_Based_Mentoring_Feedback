@@ -1,0 +1,134 @@
+# Objective: Use role-based prompts for personalized feedback.
+
+## Ask the model to act as a coding mentor.
+   Act as a coding mentor reviewing this code. Provide corrections and explain improvements.
+
+## Provide a simple piece of code (e.g., a Python function with a bug).
+
+def is_checker(str)
+    if str == str[: : -1]
+        return "Not Palindrome"
+    else:
+        return "Palindrome"
+
+# Prompt the model: "Act as a mentor reviewing this code. Provide corrections and explain improvements."
+
+Act as a mentor reviewing this code:
+
+def is_checker(str)if str == str[: : -1]return "Not Palindrome"else:return "Palindrome"
+
+Provide corrections and explain improvements
+
+# Model Response
+
+Great — I’ll review this like a mentor doing a code review.
+
+🔎# What Your Code Does
+
+def is_checker(str)
+    if str == str[: : -1]
+        return "Not Palindrome"
+    else:
+        return "Palindrome"
+
+You’re trying to check if a string is a palindrome — a word or phrase that reads the same backward and forward.
+
+❌#  Main Issues
+
+Syntax Errors:
+
+Missing colons (:) after the function definition and the if statement.
+
+Python will raise a syntax error when trying to run this code.
+
+Logical Error:
+
+The function returns "Not Palindrome" when the string is actually a palindrome.
+
+This reverses the intended meaning.
+
+Variable Naming Issue:
+
+Using str as a parameter name overrides the Python built-in type str.
+
+This can cause unexpected problems.
+
+✅# Correct Version
+
+def is_checker(text):
+    if text == text[::-1]:
+        return "Palindrome"
+    else:
+        return "Not Palindrome"
+
+Now the function correctly returns "Palindrome" when the string is a palindrome and "Not Palindrome" otherwise.
+
+💡# Suggested Improvements (Mentor Advice)
+
+1️⃣ ## Use a More Descriptive Variable Name
+
+Instead of str, use text or word:
+
+def is_checker(word):
+    if word == word[::-1]:
+        return "Palindrome"
+    else:
+        return "Not Palindrome"
+
+2️⃣# Return a Boolean for Programmatic Use
+
+Instead of returning strings, return True or False:
+
+def is_checker(word):
+    return word == word[::-1]
+
+This allows other parts of a program to use the result more effectively. 
+
+3️⃣# Wrap Logic in a Function and Add Docstring
+
+def is_checker(word: str) -> bool:
+    """
+    Check if a word is a palindrome.
+    Returns True if palindrome, False otherwise.
+    """
+    return word == word[::-1]
+
+Now the function is:
+
+Reusable
+
+Clear
+
+Professional,
+
+🎯 Final Polished Version
+
+def is_checker(word: str) -> bool:
+    """
+    Check if a word is a palindrome.
+    Returns True if palindrome, False otherwise.
+    """
+    if not isinstance(word, str):
+        raise ValueError("Input must be a string")
+    return word == word[::-1]
+
+if __name__ == "__main__":
+    test_word = "level"
+    print(f"{test_word} is palindrome? {is_checker(test_word)}")
+
+🧠 Key Learning Points
+
+[::-1] reverses a string
+
+Always check for missing colons in Python syntax
+
+Avoid using built-in names like str for variables
+
+Prefer returning Boolean values for programmatic functions
+
+Wrap code in functions with docstrings for clarity and reusability
+
+Consider input validation for robustness.
+
+# Review the response and check if the role influences feedback style.
+The model’s feedback really helped me understand my mistakes. It didn’t just fix the errors — it explained why the syntax and logic were wrong and gave suggestions to improve my code. The mentor role made the feedback detailed and professional, unlike just giving a solution. I could see exactly how to write cleaner code and use better variable names. This exercise showed me how changing the model’s role changes the style and depth of feedback, making it more useful for learning.
