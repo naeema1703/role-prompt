@@ -1,0 +1,44 @@
+# Exercise 3: Tone Variation with the Same Task
+
+## Choose one task (e.g., "Write an email inviting a candidate to an interview").
+
+**My prompt** (One for a friendly tone):
+
+In a friendly approach write an email requesting for a feedback for the meeting
+
+***model response***
+
+Hi [zahra],
+
+I hope you’re doing well 😊
+I just wanted to follow up and say thank you again for taking the time to attend the meeting.
+
+We’d really appreciate it if you could share any feedback you have—your thoughts will help us improve and do better going forward. Please feel free to be open and honest.
+
+Thanks so much, and I look forward to hearing from you!
+
+Best regards,
+[ummulqulsum]
+
+## My prompt (One for a professional tone):
+
+As a professional write an email requesting for a feedback for the meeting
+
+## model response
+
+Dear [zahra],
+
+Thank you for attending the recent meeting. We appreciate the time and contributions you made during the discussion.
+
+We would be grateful if you could share your feedback regarding the meeting. Your insights will help us evaluate the session and improve future meetings.
+
+Please feel free to provide your comments at your convenience. We look forward to hearing from you.
+
+Kind regards,
+[ummulqulsum]
+
+## Comparison of Outputs
+
+Both emails request feedback for a meeting, so the content remains the same. However, the tone changes based on the instructions.
+The friendly tone uses warm and casual language, making the message feel approachable and relaxed.
+The professional tone is more formal, polite, and structured, using respectful wording suitable for a workplace setting.

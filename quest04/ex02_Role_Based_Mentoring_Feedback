@@ -124,11 +124,11 @@ Always check for missing colons in Python syntax
 
 Avoid using built-in names like str for variables
 
-Prefer returning Boolean values for programmatic functions
+eturning Boolean values for programmatic functions
 
 Wrap code in functions with docstrings for clarity and reusability
 
 Consider input validation for robustness.
 
-# Review the response and check if the role influences feedback style.
-The model’s feedback really helped me understand my mistakes. It didn’t just fix the errors — it explained why the syntax and logic were wrong and gave suggestions to improve my code. The mentor role made the feedback detailed and professional, unlike just giving a solution. I could see exactly how to write cleaner code and use better variable names. This exercise showed me how changing the model’s role changes the style and depth of feedback, making it more useful for learning.
+# Review the response and check if the role influences feedback style.d gave suggestions to improve my code. The mentor role made the feedback detailed and professional, unlike just giving a solution. I could see exactly how to write cleaner code and use better variable names. This exercise showed me how changing the model’s role changes the style and depth of feedback, making it more useful for learning.            
+The model’s feedback really helped me understand my mistakes. It didn’t just fix the errors — it explained why the syntax and logic were wrong an
